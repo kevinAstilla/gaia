@@ -1,4 +1,4 @@
-# Raven
+# Gaia
 
 A **Vue 3 + Ionic + Capacitor** web/mobile app with an **Express + MongoDB** backend and a fully scaffolded **AI-assisted E2E testing pipeline** using Playwright and Claude Code.
 
@@ -22,7 +22,7 @@ This repo serves as a base template. Clone it to get the full stack and testing 
 ## Project Structure
 
 ```
-raven/
+gaia/
 ├── src/                        # Vue 3 frontend (Ionic + Capacitor)
 │   ├── components/
 │   ├── views/

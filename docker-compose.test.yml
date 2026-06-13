@@ -3,11 +3,11 @@ version: '3.8'
 services:
   mongo-test:
     image: mongo:7
-    container_name: raven-mongo-test
+    container_name: gaia-mongo-test
     ports:
       - '27018:27017'
     environment:
-      MONGO_INITDB_DATABASE: raven_test
+      MONGO_INITDB_DATABASE: gaia_test
     tmpfs:
       - /data/db
     healthcheck:

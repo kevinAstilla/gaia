@@ -4,7 +4,7 @@ import { testRouter } from './routes/test/index.js'
 
 const app = express()
 const PORT = process.env.PORT || 3001
-const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27018/raven_test'
+const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27018/gaia_test'
 
 app.use(express.json())
 

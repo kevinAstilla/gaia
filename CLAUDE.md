@@ -1,4 +1,4 @@
-# Raven — Claude Code Conventions
+# Gaia — Claude Code Conventions
 
 ## E2E Testing
 
